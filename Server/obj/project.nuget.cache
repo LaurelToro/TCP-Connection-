@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "nZ+tQX6MpoA=",
+  "dgSpecHash": "OjPKo6rhN9s=",
   "success": true,
-  "projectFilePath": "C:\\Users\\LaurelToro\\Documents\\C#\\SocketTCPTest\\SocketTCPTest.csproj",
+  "projectFilePath": "C:\\Users\\LaurelToro\\Documents\\C#\\SocketTCPTest\\Server\\SocketTCPTest.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }

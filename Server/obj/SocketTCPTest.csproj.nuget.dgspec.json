@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\LaurelToro\\Documents\\C#\\SocketTCPTest\\SocketTCPTest.csproj": {}
+    "C:\\Users\\LaurelToro\\Documents\\C#\\SocketTCPTest\\Server\\SocketTCPTest.csproj": {}
   },
   "projects": {
-    "C:\\Users\\LaurelToro\\Documents\\C#\\SocketTCPTest\\SocketTCPTest.csproj": {
+    "C:\\Users\\LaurelToro\\Documents\\C#\\SocketTCPTest\\Server\\SocketTCPTest.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\LaurelToro\\Documents\\C#\\SocketTCPTest\\SocketTCPTest.csproj",
+        "projectUniqueName": "C:\\Users\\LaurelToro\\Documents\\C#\\SocketTCPTest\\Server\\SocketTCPTest.csproj",
         "projectName": "SocketTCPTest",
-        "projectPath": "C:\\Users\\LaurelToro\\Documents\\C#\\SocketTCPTest\\SocketTCPTest.csproj",
+        "projectPath": "C:\\Users\\LaurelToro\\Documents\\C#\\SocketTCPTest\\Server\\SocketTCPTest.csproj",
         "packagesPath": "C:\\Users\\LaurelToro\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\LaurelToro\\Documents\\C#\\SocketTCPTest\\obj\\",
+        "outputPath": "C:\\Users\\LaurelToro\\Documents\\C#\\SocketTCPTest\\Server\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

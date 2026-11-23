@@ -5,6 +5,9 @@ namespace Client
 {
     class Program
     {
+        public static string OutputDirectory = Path.Combine(
+        Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory), "systeminfo");
+        
         static async Task Main(string[] args)
         {
             await StartClient();
@@ -12,9 +15,7 @@ namespace Client
 
         static async Task StartClient()
         {
-            var desktopPath = Environment.GetFolderPath(
-            Environment.SpecialFolder.Desktop);
-            var filePath = Path.Combine(desktopPath, "SystemInfo.txt");
+            var filePath = OutputDirectory;
             var message = await File.ReadAllTextAsync(filePath);
             using var client = new TcpClient();
             await client.ConnectAsync("192.168.50.1", 5000);

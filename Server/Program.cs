@@ -6,6 +6,9 @@ namespace Server
 {
     class Program
     {
+        public static string OutputDirectory = Path.Combine(
+        Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory), "systeminfo");
+        
         static async Task Main(string[] args)
         {
             await StartServer();
@@ -28,9 +31,7 @@ namespace Server
                         AutoFlush = true
                     };
 
-                    var desktopPath = Environment.GetFolderPath(
-                    Environment.SpecialFolder.Desktop);
-                    var filePath = Path.Combine(desktopPath, "SystemReport.txt");
+                    var filePath = OutputDirectory;
                     var message = await reader.ReadToEndAsync();
 
                     await File.AppendAllTextAsync(

@@ -31,7 +31,7 @@ namespace Server
                         AutoFlush = true
                     };
 
-                    var filePath = OutputDirectory;
+                    var filePath = Path.Combine(OutputDirectory, "SystemReport.txt");
                     var message = await reader.ReadToEndAsync();
 
                     await File.AppendAllTextAsync(

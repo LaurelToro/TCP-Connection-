@@ -15,7 +15,7 @@ namespace Client
 
         static async Task StartClient()
         {
-            var filePath = OutputDirectory;
+            var filePath = Path.Combine(OutputDirectory, "SystemReport.txt");;
             var message = await File.ReadAllTextAsync(filePath);
             using var client = new TcpClient();
             await client.ConnectAsync("192.168.50.1", 5000);

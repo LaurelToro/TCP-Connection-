@@ -2,6 +2,7 @@
 using System.Net.Sockets;
 using System.Text;
 
+
 namespace Server
 {
     class Program
@@ -32,15 +33,13 @@ namespace Server
                     {
                         AutoFlush = true
                     };
-
-                    var filePath = Path.Combine(OutputDirectory, "System Report.txt");
                     var message = await reader.ReadToEndAsync();
+                    var timestamp = DateTimeOffset.UtcNow.ToString("yyyyMMdd-HHmmss");
+                    var filePath = Path.Combine(OutputDirectory, $"System-Report-{timestamp}.txt");
 
-                    await File.AppendAllTextAsync(
-                        filePath,
-                        message + Environment.NewLine + "#################" + Environment.NewLine);
-
-                    await writer.WriteLineAsync("Message received");
+                    await File.WriteAllTextAsync(filePath, message);
+                    Console.WriteLine($"Data received, dumped to: {filePath}");
+                    await writer.WriteLineAsync("Data received");
                 }
             }
             finally

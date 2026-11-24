@@ -9,8 +9,10 @@ namespace Server
         public static string OutputDirectory = Path.Combine(
         Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory), "Diagnostics");
         
+        
         static async Task Main(string[] args)
         {
+            Directory.CreateDirectory(OutputDirectory);
             await StartServer();
         }
         static async Task StartServer()

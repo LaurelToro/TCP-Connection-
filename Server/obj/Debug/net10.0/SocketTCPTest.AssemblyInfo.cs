@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SocketTCPTest")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+27a9823a2ec3766b9d8105a9a6cdd137b004918e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1215eda737a70911aa1e29bf99057e173ec2be03")]
 [assembly: System.Reflection.AssemblyProductAttribute("SocketTCPTest")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SocketTCPTest")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
